@@ -1,0 +1,6 @@
+{
+  "name": "ArchiveForge GitHub Sync",
+  "description": "Automated GitHub Actions workflow and browser workbench that converts uploaded .zip archives into ArchiveForge .txt bundles and publishes them into your repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
